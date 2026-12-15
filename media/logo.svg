@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 100 1082 802" width="1082" height="802">
+  <!-- Monogramme RG redessiné d'après la carte de visite du cabinet (photo du 10/12/2026).
+       Le R passe sous l'arc du G : le masque ouvre l'espace entre les deux lettres. -->
+  <mask id="passage" maskUnits="userSpaceOnUse" x="0" y="0" width="1300" height="1000">
+    <rect width="1300" height="1000" fill="#fff" />
+    <path d="M498 475A363 363 0 0 1 1117 245" fill="none" stroke="#000" stroke-width="104" />
+  </mask>
+  <g fill="none" stroke="#c9c8d6" stroke-width="42" stroke-linecap="round">
+    <g mask="url(#passage)">
+      <path d="M160 862V150H521A212.5 212.5 0 0 1 521 575H160" />
+      <path d="M556 575L735 862" />
+    </g>
+    <path d="M498 475A363 363 0 0 1 1117 245" />
+    <path d="M915 510H1162V862M1162 704A363 363 0 0 1 818 862" />
+  </g>
+</svg>
